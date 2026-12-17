@@ -34,8 +34,7 @@ jobs:
 
           script: |
             echo "SSH Connection Successful"
-            whoami
-            pwd
-            node -v
-            npm -v
-            pm2 list
+            cd /home/cicd-project
+            chmod +x deploy.sh
+            ./deploy.sh
+            echo "Deployment Completed"
